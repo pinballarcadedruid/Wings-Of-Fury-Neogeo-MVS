@@ -4,7 +4,7 @@ An unofficial Neo Geo port of the Amiga version of *Wings of Fury*. Take off fro
 
 The port compiles the C game logic from [sy2002/wof-wasm](https://github.com/sy2002/wof-wasm) for the Neo Geo’s Motorola 68000. A Z80 driver handles sound through the YM2610. The build uses WebAssembly on the host to prepare music and intro screens. The finished cartridge runs directly in MAME.
 
-**Status** — Playable in MAME on Windows. Physical Neo Geo hardware remains untested.
+**Status** - Playable in MAME on Windows. Physical Neo Geo hardware remains untested.
 
 ## What's included
 
